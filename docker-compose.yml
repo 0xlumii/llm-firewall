@@ -27,7 +27,7 @@ services:
     ports:
       - '8000:8000'
     environment:
-      - UPSTREAM_LLM_URL=http://ollama:11434
+      - UPSTREAM_LLM_URL=http://ollama:11434/api/generate
       - MODEL_NAME=qwen2.5:1.5b
     depends_on:
       - ollama

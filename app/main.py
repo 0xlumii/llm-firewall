@@ -39,7 +39,7 @@ async def protected_chat(req: ChatRequest):
 
     guardrail_ms = round((time.perf_counter() - start_time) * 1000, 2)
 
-    async with httpx.AsyncClient(timeout=30.0) as client:
+    async with httpx.AsyncClient(timeout=120.0) as client:
         res = await client.post(
             UPSTREAM_LLM_URL,
             json={
