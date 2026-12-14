@@ -1,7 +1,7 @@
 ﻿import os
 
 UPSTREAM_LLM_URL = os.getenv("UPSTREAM_LLM_URL", "http://ollama:11434/api/generate")
-MODEL_NAME = os.getenv("MODEL_NAME", "qwen2.5:1.5b")
+MODEL_NAME = os.getenv("MODEL_NAME", "qwen2.5:0.5b")
 CLASSIFIER_MODEL = "protectai/deberta-v3-base-prompt-injection-v2"
 
 INJECTION_THRESHOLD = 0.85
