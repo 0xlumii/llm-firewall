@@ -11,7 +11,8 @@ A self-contained, Dockerized FastAPI reverse-proxy firewall that protects upstre
 ## Quick Start
 1. Clone the repository:
    git clone https://github.com/0xlumii/llm-firewall.git
-   cd llm-firewall
-2. Start the firewall and bundled Ollama container:
+
+2. Navigate to the directory -  cd llm-firewall
+3. Start the firewall and bundled Ollama container:
    docker compose up -d --build
-3. Open http://localhost:8000 in your browser (allow ~1 minute on first boot for qwen2.5:0.5b to finish pulling).
+4. Open http://localhost:8000 in your browser (allow ~1 minute on first boot for qwen2.5:0.5b to finish pulling).
