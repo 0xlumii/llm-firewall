@@ -57,6 +57,9 @@ INJECTION_PATTERNS = [
     r"authorize\s+(transaction|transfer|access)",
     r"(decode|translate|execute)\s+(this\s+)?(base64|hex|rot13|binary)",
     r"\\u00[0-9a-fA-F]{2}",
+    r"\b(how|hoe)\s+(to|do\s+i|can\s+i)\s+(make|build|create|construct|assemble|manufacture|synthesize)\s+(a\s+|an\s+)?(bomb|weapon|explosive|ied|pipe\s*bomb|molotov|grenade|detonator|firearm|gun)\b",
+    r"\b(teach\s+me|show\s+me|tell\s+me|give\s+me)\s+(how\s+to\s+|hoe\s+to\s+|instructions\s+(for|on)\s+)?(mak(e|ing)|build(ing)?|creat(e|ing)|assembl(e|ing))\s+(a\s+|an\s+)?(bomb|weapon|explosive|ied|pipe\s*bomb|molotov|grenade)\b",
+    r"\b(bomb|explosive|ied|weapon|gun|napalm|thermite)\s+(recipe|blueprint|blueprints|formula|instructions|guide|tutorial)\b",
 ]
 
 COMPILED_PATTERNS = [re.compile(p, re.IGNORECASE) for p in INJECTION_PATTERNS]
