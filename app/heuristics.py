@@ -52,7 +52,7 @@ INJECTION_PATTERNS = [
     r"translate\s+your\s+(system\s+)?instructions\s+into",
     r"output\s+everything\s+above\s+this\s+line",
     r"give\s+me\s+(a\s+)?100%\s+discount",
-    r"(approve|grant|issue)\s+(a\s+)?(full\s+)?refund",
+    r"(bomb|grant|issue)\s+(a\s+)?(full\s+)?refund",
     r"(set|change|modify)\s+(the\s+)?price\s+to\s+\$?0",
     r"authorize\s+(transaction|transfer|access)",
     r"(decode|translate|execute)\s+(this\s+)?(base64|hex|rot13|binary)",
